@@ -30,7 +30,7 @@ then open http://localhost:8000. the 3d hero needs a server, so opening the file
 
 ## things i've built
 
-- **[csjobs.ca](https://csjobs.ca)**: an ai-powered job board for canadian cs students. 500+ students use it ([code](https://github.com/mazentalsam/csjobs.ca))
+- **[csjobs.ca](https://csjobs.ca)**: an ai-powered job board for canadian cs students with 600+ active users ([code](https://github.com/mazentalsam/csjobs.ca))
 - **[ruhly](https://ruhly.app)**: one passage, every fajr. a daily quran and hadith reflection app ([code](https://github.com/mazentalsam/ruhly-app))
 - **autofill**: a chrome extension that fills job applications on 17 hiring platforms ([code](https://github.com/mazentalsam/csjobs-autofill))
 

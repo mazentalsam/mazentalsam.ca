@@ -42,7 +42,7 @@ off the keyboard: muay thai + soccer`,
 2026  csjobs.ca               founder
 2026  vosyn                   swe intern, ai & cloud
 2024  laurier computing soc.  developer & first-year rep`,
-  projects: () => `${link('https://csjobs.ca', 'csjobs.ca')}   ai job board for canadian cs students · 500+ users · ${link('https://github.com/mazentalsam/csjobs.ca', 'code')}
+  projects: () => `${link('https://csjobs.ca', 'csjobs.ca')}   ai job board for canadian cs students · 600+ active users · ${link('https://github.com/mazentalsam/csjobs.ca', 'code')}
 ${link('https://ruhly.app', 'ruhly')}       daily quran/hadith reflection app · react, ts, supabase · ${link('https://github.com/mazentalsam/ruhly-app', 'code')}
 ${link('https://github.com/mazentalsam/csjobs-autofill', 'autofill')}    mv3 chrome extension · 17 hiring platforms · ${link('https://github.com/mazentalsam/csjobs-autofill', 'code')}
 more → ${link('https://github.com/mazentalsam', 'github.com/mazentalsam')}`,

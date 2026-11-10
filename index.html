@@ -6,7 +6,7 @@
   <title>mazen talsam — software engineer</title>
   <meta name="description" content="mazen talsam — cs at laurier, founder of csjobs.ca, software engineer co-op at td (jan–apr 2027). i build backends that don't break.">
   <meta property="og:title" content="mazen talsam — software engineer">
-  <meta property="og:description" content="cs student at wilfrid laurier, founder of csjobs.ca (500+ students) and software engineer co-op at td for winter 2027. i build backends that don't break.">
+  <meta property="og:description" content="cs student at wilfrid laurier, founder of csjobs.ca (600+ active users) and software engineer co-op at td for winter 2027. i build backends that don't break.">
   <meta property="og:image" content="https://mazentalsam.ca/assets/images/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261031153211">
+  <link rel="stylesheet" href="style.css?v=20261109214957">
   <script type="importmap">
     {
       "imports": {
@@ -33,8 +33,8 @@
     }
   </script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-  <script src="assets/js/app.js?v=20261031153211" defer></script>
-  <script src="assets/js/terminal.js?v=20261031153211" defer></script>
+  <script src="assets/js/app.js?v=20261109214957" defer></script>
+  <script src="assets/js/terminal.js?v=20261109214957" defer></script>
 </head>
 <body class="is-loading">
   <a class="skip" href="#main">skip to content</a>
@@ -119,7 +119,7 @@
             <span class="line"><span class="bold">that don't break.</span></span>
           </h1>
           <p class="hero__lede h6">
-            cs at laurier. founder of <a href="https://csjobs.ca" target="_blank" rel="noopener">csjobs.ca</a> (500+ students use it).
+            cs at laurier. founder of <a href="https://csjobs.ca" target="_blank" rel="noopener">csjobs.ca</a> (600+ active users).
             <span data-until="2027-01-03">incoming swe co-op at <strong>td</strong>.</span><span data-from="2027-01-04" data-until="2027-04-23">currently a swe co-op at <strong>td</strong>.</span><span data-from="2027-04-24">most recently a swe co-op at <strong>td</strong>.</span> i like fast pipelines, clean schemas, and kicking pads after.
           </p>
           <div class="hero__cta">
@@ -165,7 +165,7 @@
             <p class="edu reveal-fade"><b>wilfrid laurier university</b> · <span class="edu__gold">b.a. computer science · expected 2028</span><br>
               <span>coursework: data structures &amp; algorithms (python, c), object-oriented programming (java), relational databases / sql · aws cloud club, corporate member</span></p>
             <ul class="stack reveal-fade" aria-label="core stack">
-              <li>python</li><li>java</li><li>typescript</li><li>c</li><li>sql</li><li>fastapi</li><li>flask</li><li>django</li><li>node.js</li><li>react</li><li>next.js</li><li>postgresql</li><li>sqlalchemy</li><li>supabase</li><li>docker</li><li>linux</li>
+              <li>python</li><li>java</li><li>typescript</li><li>c</li><li>sql</li><li>fastapi</li><li>flask</li><li>django</li><li>node.js</li><li>react</li><li>next.js</li><li>postgresql</li><li>sqlalchemy</li><li>supabase</li><li>claude api</li><li>docker</li><li>linux</li>
             </ul>
             <a class="btn" href="#now" data-scroll>
               <span class="btn__ball"></span><span class="btn__label">what i'm up to</span>
@@ -194,7 +194,7 @@
           <article class="ncard ncard--dark reveal-fade" data-until="2026-12-31">
             <p class="ncard__k">building</p>
             <h3 class="ncard__t">homie.ai</h3>
-            <p class="ncard__d">tech lead for 2 of 4 pods (9 engineers). i own the app ↔ llm agent contract and the postgres rls.</p>
+            <p class="ncard__d">tech lead for 2 of 4 pods (9 engineers). i own the app ↔ llm agent contract and the postgres schema.</p>
           </article>
           <article class="ncard ncard--csjobs reveal-fade" id="shipCard">
             <p class="ncard__k">shipping</p>
@@ -204,7 +204,7 @@
           <article class="ncard ncard--aws reveal-fade">
             <p class="ncard__k">learning</p>
             <h3 class="ncard__t">cloud infrastructure</h3>
-            <p class="ncard__d">aws cloud club at laurier. going deeper on queues, caching, and not paying for idle servers.</p>
+            <p class="ncard__d">aws cloud club at laurier. built the site for our scaleup with aws keynote and helped host 50 attendees. going deeper on queues and caching.</p>
           </article>
           <button class="ncard ncard--accent ncard--game reveal-fade" id="muaythai" type="button" aria-label="muay thai: tap to throw a strike, hold to charge a super strike">
             <p class="ncard__k">training</p>
@@ -290,8 +290,10 @@
             <p class="job__role">tech lead &amp; full-stack engineer</p>
             <p class="job__loc">remote</p>
             <p class="diamond">tech lead for 2 of 4 pods (9 of 17 engineers) on an ai app that furnishes a room to your budget and style.</p>
-            <p class="diamond">own the app–llm agent contract (block schema, tool interface, actions api), frozen in week 3 so 4 pods ship in parallel.</p>
-            <p class="diamond">writing postgres migrations and row-level security on fastapi + sqlalchemy so every user's rooms stay isolated.</p>
+            <p class="diamond">owned the app–llm agent contract (block schema, tool interface, actions api), frozen in week 3 so 4 pods ship in parallel.</p>
+            <p class="diamond">designed the postgres schema for 9 core objects with row-level security on fastapi and sqlalchemy.</p>
+            <p class="diamond">built an llm categorizer (claude haiku, structured outputs) at 24/24 category accuracy, cutting runs from 40 min to 6.</p>
+            <p class="diamond">gated product sizes on a quote verified word-for-word against the source page, so no unverified size ships.</p>
           </div>
         </article>
 
@@ -306,10 +308,10 @@
             <h3 class="h4 bold">csjobs.ca</h3>
             <p class="job__role">founder &amp; full-stack developer</p>
             <p class="job__loc">remote</p>
-            <p class="diamond">built and launched a searchable job board used by 500+ students, with paying subscribers, on python/flask.</p>
+            <p class="diamond">built a job board with 600+ active users and paying subscribers on python/flask, sqlite and stripe.</p>
             <p class="diamond">cut llm resume tailoring from 45s to 8s at 1.5¢ per run after benchmarking 6 models on an eval set.</p>
             <p class="diamond">killed intermittent 502s hitting 1 in 4 requests by moving scraping out of the gunicorn worker.</p>
-            <p class="diamond">made resume parsing hallucination-proof: the llm returns only line numbers, validated against the source.</p>
+            <p class="diamond">blocked made-up content: the llm returns only line references, validated against the source resume.</p>
             <p class="diamond">engineered 40+ python scrapers across 640+ career sites on 13 ats platforms, lifting recall from 74% to 83%.</p>
           </div>
         </article>
@@ -368,7 +370,7 @@
               <div class="pcard__info">
                 <p class="h6">2026 — present · live</p>
                 <h3 class="h3"><span class="brand">cs</span>jobs.ca</h3>
-                <p class="pcard__desc">ai-powered job board for canadian cs students. 500+ users with paying subscribers, 40+ scrapers across 640+ career sites, llm resume tailoring in 8s. python, flask, gunicorn.</p>
+                <p class="pcard__desc">ai-powered job board for canadian cs students. 600+ active users with paying subscribers, 40+ scrapers across 640+ career sites, llm resume tailoring in 8s. python, flask, gunicorn.</p>
                 <div class="pcard__links"><a class="plink plink--live" href="https://csjobs.ca" target="_blank" rel="noopener">live site ↗</a><a class="plink" href="https://github.com/mazentalsam/csjobs.ca" target="_blank" rel="noopener">github ↗</a></div>
               </div>
               <div class="pcard__media"><img src="assets/images/csjobs.jpg" alt="csjobs.ca on desktop and mobile: every cs co-op in canada, one board" loading="lazy"></div>
@@ -381,7 +383,7 @@
               <div class="pcard__info">
                 <p class="h6">2026 · co-founder &amp; lead engineer · ruhly.app</p>
                 <h3 class="h3"><img src="assets/images/logos/ruhly-mark.png" alt="" class="brand-mark">ruhly</h3>
-                <p class="pcard__desc">one passage, every fajr. quran and hadith matched to your mood in 8 languages, rtl arabic and urdu included. free-tier caps enforced with postgres triggers and row locking; web push built from scratch for 5 reminder types. react, typescript, supabase.</p>
+                <p class="pcard__desc">one passage, every fajr. sourced quran and hadith matched to your mood in 8 languages, rtl arabic and urdu included. claude only classifies over 12 pre-written themes, never writes religious text. 200-person waitlist from 300k+ views of pre-launch content. react, typescript, supabase.</p>
                 <div class="pcard__links"><a class="plink plink--live" href="https://ruhly.app" target="_blank" rel="noopener">live site ↗</a><a class="plink" href="https://github.com/mazentalsam/ruhly-app" target="_blank" rel="noopener">github ↗</a></div>
               </div>
               <div class="pcard__media">
@@ -422,7 +424,7 @@
       <section class="ship" id="shiplog">
         <h2 class="section-title reveal"><span class="line"><span>ship log</span></span></h2>
         <div class="ship__stats grid">
-          <div class="stat reveal-fade"><p class="stat__n"><span data-count="500" id="statStudents">0</span>+</p><p class="stat__l">students on csjobs.ca</p></div>
+          <div class="stat reveal-fade"><p class="stat__n"><span data-count="600" id="statStudents">0</span>+</p><p class="stat__l">active users on csjobs.ca</p></div>
           <div class="stat reveal-fade"><p class="stat__n"><span data-count="640" id="statSites">0</span>+</p><p class="stat__l">career sites scraped</p></div>
           <div class="stat reveal-fade"><p class="stat__n"><span data-count="45">0</span>s → <span data-count="8">0</span>s</p><p class="stat__l">llm resume tailoring</p></div>
           <div class="stat reveal-fade"><p class="stat__n"><span data-count="1224" id="contribTotal">0</span></p><p class="stat__l">github contributions, last year</p></div>
