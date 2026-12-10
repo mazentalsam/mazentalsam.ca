@@ -41,8 +41,7 @@ off the keyboard: muay thai + soccer`,
 2026  ruhly                   software engineer
 2026  pm accelerator/homie.ai swe intern, 1st of 7 teams
 2026  csjobs.ca               founder
-2026  vosyn                   back-end developer intern
-2024  laurier computing soc.  developer & first-year rep`,
+2026  vosyn                   back-end developer intern`,
   projects: () => `${link('https://csjobs.ca', 'csjobs.ca')}   ai job board for canadian cs students · 800+ active users · ${link('https://github.com/mazentalsam/csjobs.ca', 'code')}
 ${link('https://ruhly.app', 'ruhly')}       daily quran/hadith reflection app · react, ts, supabase · ${link('https://github.com/mazentalsam/ruhly-app', 'code')}
 ${link('https://github.com/mazentalsam/csjobs-autofill', 'autofill')}    mv3 chrome extension · 17 hiring platforms · ${link('https://github.com/mazentalsam/csjobs-autofill', 'code')}
