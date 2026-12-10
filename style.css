@@ -343,15 +343,6 @@ section { padding-top: calc(var(--gap) * 2); }
 .badge__mark--light img { width: 78%; height: 78%; object-fit: contain; }
 .badge__mark--dark { background: #0a0a0a; }
 .badge__mark--dark img { width: 46%; height: 70%; object-fit: contain; }
-/* skypulse cover: a small weather widget */
-.pcard__bg--sky { background: radial-gradient(70% 90% at 75% 40%, #3d7bff 0%, #173a8a 45%, #070d1c 100%); opacity: .75; filter: none; }
-.cover--sky { background: linear-gradient(170deg, #5b8def 0%, #2f5fc7 55%, #1d3f91 100%); color: #fff; padding: 2vw; gap: .7vw; justify-content: center; }
-.sky__place { font-size: clamp(12px, 1vw, 18px); opacity: .85; }
-.sky__temp { font-size: clamp(44px, 5.5vw, 96px); font-weight: 600; letter-spacing: -.04em; line-height: 1; display: flex; align-items: baseline; gap: .4em; }
-.sky__temp span { font-size: clamp(12px, .95vw, 17px); font-weight: 500; letter-spacing: 0; opacity: .85; }
-.sky__insight { font-size: clamp(12px, .95vw, 17px); padding: .7em 1em; border-radius: .8em; background: rgba(255,255,255,.16); }
-.sky__ci { display: flex; flex-wrap: wrap; gap: .5em; }
-.sky__ci span { font-family: "JetBrains Mono", monospace; font-size: clamp(10px, .75vw, 13px); padding: .35em .8em; border-radius: 99px; background: rgba(10,11,13,.55); color: #39d353; }
 .badge__mark--small img { width: 62%; height: 62%; image-rendering: auto; }
 .badge__name { margin-top: .7em; font-weight: 700; font-size: 1em; color: #141414; }
 .badge__role { font-size: .75em; color: #6e6c67; text-transform: lowercase; letter-spacing: .1em; margin-top: .2em; }
