@@ -61,7 +61,7 @@ frontend    react, next.js, react native, tailwind`,
   },
   resume: () => {
     const a = document.createElement('a');
-    a.href = 'assets/Mazen-Talsam-Resume.pdf'; a.download = 'Mazen-Talsam-Resume.pdf'; a.click();
+    a.href = 'assets/Mazen-Talsam-Resume.pdf'; a.download = 'Mazen Talsam - Resume.pdf'; a.click();
     return '<span class="ok">✓</span> downloading resume…';
   },
   email: () => {
