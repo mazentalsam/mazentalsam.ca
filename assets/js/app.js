@@ -141,7 +141,7 @@ if (!reduced) setInterval(() => {
 }, 1300);
 
 /* ===== 3D hero scene (lazy; failure leaves the dark window + tiles) ===== */
-import('./scene.js?v=20261210121932').then((m) => m.initScene($('#scene'), { reduced })).catch((err) => console.warn('3D scene disabled:', err));
+import('./scene.js?v=20261210122026').then((m) => m.initScene($('#scene'), { reduced })).catch((err) => console.warn('3D scene disabled:', err));
 
 /* ===== Quote: split into words with random 3D start states ===== */
 const quoteText = $('#quoteText');
@@ -743,7 +743,6 @@ fetch('https://github-contributions-api.jogruber.de/v4/mazentalsam?y=last')
 const marquee = $('#marquee');
 const logo = $('.logo');
 const parallax = $$('[data-speed]');
-const photo = $('.about__photo img');
 const quoteSection = $('#quote');
 const cards = $$('.pcard');
 let lastY = scrollY;
@@ -772,8 +771,6 @@ function frame(now) {
       el.style.transform = `translate3d(0, ${centerOffset * parseFloat(el.dataset.speed)}px, 0)`;
     });
 
-    const pr = photo.parentElement.getBoundingClientRect();
-    if (pr.bottom > 0 && pr.top < vh) photo.style.setProperty('--py', `${clamp(((pr.top / vh) - 0.5) * -12, -6, 6)}%`); // img overhangs ±6.5%, never show an edge
 
     // quote words assemble while the sticky section is pinned
     const qr = quoteSection.getBoundingClientRect();
