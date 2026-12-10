@@ -141,7 +141,7 @@ if (!reduced) setInterval(() => {
 }, 1300);
 
 /* ===== 3D hero scene (lazy; failure leaves the dark window + tiles) ===== */
-import('./scene.js?v=20261210120113').then((m) => m.initScene($('#scene'), { reduced })).catch((err) => console.warn('3D scene disabled:', err));
+import('./scene.js?v=20261210120957').then((m) => m.initScene($('#scene'), { reduced })).catch((err) => console.warn('3D scene disabled:', err));
 
 /* ===== Quote: split into words with random 3D start states ===== */
 const quoteText = $('#quoteText');
@@ -773,7 +773,7 @@ function frame(now) {
     });
 
     const pr = photo.parentElement.getBoundingClientRect();
-    if (pr.bottom > 0 && pr.top < vh) photo.style.setProperty('--py', `${((pr.top / vh) - 0.5) * -12}%`);
+    if (pr.bottom > 0 && pr.top < vh) photo.style.setProperty('--py', `${clamp(((pr.top / vh) - 0.5) * -12, -6, 6)}%`); // img overhangs ±6.5%, never show an edge
 
     // quote words assemble while the sticky section is pinned
     const qr = quoteSection.getBoundingClientRect();

@@ -28,23 +28,25 @@ founder of csjobs.ca · ${{ before: 'incoming swe co-op @ td', during: 'swe co-o
 off the keyboard: muay thai + soccer`,
   // tdPhase / today come from app.js (date-aware content)
   now: () => [
-    today <= '2026-12-31' && 'building   homie.ai — tech lead, 2 pods, 9 engineers',
+    today <= '2026-12-31' && 'building   homie.ai — 1st of 7 teams, agents + ranking',
     'shipping   csjobs.ca — new scrapers every week',
-    { before: 'next       td global technology solutions, jan 4 – apr 23 2027',
-      during: 'working    td global technology solutions, until apr 23',
+    { before: 'next       td global technology & solutions, jan 4 – apr 23 2027',
+      during: 'working    td global technology & solutions, until apr 23',
       after: 'next       open to summer & fall 2027' }[tdPhase],
     'training   muay thai',
     'playing    soccer',
     'learning   cloud infrastructure (aws cloud club)',
   ].filter(Boolean).join('\n'),
   experience: () => `2027  td                      swe co-op${tdPhase === 'before' ? ' (incoming)' : tdPhase === 'during' ? ' (current)' : ''}
-2026  pm accelerator/homie.ai tech lead & full-stack
+2026  ruhly                   software engineer
+2026  pm accelerator/homie.ai swe intern, 1st of 7 teams
 2026  csjobs.ca               founder
-2026  vosyn                   swe intern, ai & cloud
+2026  vosyn                   back-end developer intern
 2024  laurier computing soc.  developer & first-year rep`,
-  projects: () => `${link('https://csjobs.ca', 'csjobs.ca')}   ai job board for canadian cs students · 600+ active users · ${link('https://github.com/mazentalsam/csjobs.ca', 'code')}
+  projects: () => `${link('https://csjobs.ca', 'csjobs.ca')}   ai job board for canadian cs students · 800+ active users · ${link('https://github.com/mazentalsam/csjobs.ca', 'code')}
 ${link('https://ruhly.app', 'ruhly')}       daily quran/hadith reflection app · react, ts, supabase · ${link('https://github.com/mazentalsam/ruhly-app', 'code')}
 ${link('https://github.com/mazentalsam/csjobs-autofill', 'autofill')}    mv3 chrome extension · 17 hiring platforms · ${link('https://github.com/mazentalsam/csjobs-autofill', 'code')}
+${link('https://github.com/mazentalsam/skypulse', 'skypulse')}    ai weather platform · claude insights, 68 tests, 3-stage ci
 more → ${link('https://github.com/mazentalsam', 'github.com/mazentalsam')}`,
   stack: () => `languages   python, typescript, javascript, java, c, sql
 backend     fastapi, flask, django, node, express
