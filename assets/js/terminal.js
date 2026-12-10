@@ -28,7 +28,7 @@ founder of csjobs.ca · ${{ before: 'incoming swe co-op @ td', during: 'swe co-o
 off the keyboard: muay thai + soccer`,
   // tdPhase / today come from app.js (date-aware content)
   now: () => [
-    today <= '2026-12-31' && 'building   homie.ai — 1st of 7 teams, agents + ranking',
+    today <= '2026-12-02' && 'building   homie.ai — 1st of 7 teams, agents + ranking',
     'shipping   csjobs.ca — new scrapers every week',
     { before: 'next       td global technology & solutions, jan 4 – apr 23 2027',
       during: 'working    td global technology & solutions, until apr 23',
